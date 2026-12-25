@@ -1,4 +1,4 @@
-<a href="https://portfolio.134-98-144-57.nip.io"><img src="art/banner.svg" width="100%" alt="Aniket Wable, software developer at KPIT Technologies: full-stack, C++, LiDAR perception and applied AI. KPIT hackathon winner, 2026."></a>
+<a href="https://portfolio.134-98-144-57.nip.io"><picture><source media="(max-width: 600px)" srcset="art/banner-phone.svg"><img src="art/banner.svg" width="100%" alt="Aniket Wable, software developer at KPIT Technologies: full-stack, C++, LiDAR perception and applied AI. KPIT hackathon winner, 2026."></picture></a>
 
 I'm a software developer at KPIT Technologies in Pune, India. I work across **full-stack platforms, C++, LiDAR perception and applied AI**. Repair Flow won the KPIT hackathon in June 2026.
 
@@ -24,7 +24,13 @@ You can try interactive demos of this work, made with invented data, on [my port
 
 ## Skills
 
-<img src="art/skills.svg" width="100%" alt="Languages: C++, Python, TypeScript, Rust, Kotlin, SQL. Full stack: Angular, React, Next.js, FastAPI, Django REST, Node.js, PostgreSQL, MongoDB. Applied AI: RAG, LLM integration, embeddings, hybrid search, Qdrant. LiDAR and ADAS: ROS, PCL, OpenCV, CARLA, LeGO-LOAM. DevOps: Docker, Azure, Jenkins, GitHub Actions">
+<p align="center">
+<img src="art/skills-full-stack.svg" width="412" alt="Full stack: Angular, React, Next.js, FastAPI, Django REST, Node.js, PostgreSQL, MongoDB">
+<img src="art/skills-applied-ai.svg" width="412" alt="Applied AI: RAG, LLM integration, embeddings, hybrid search, Qdrant, Gemini, OpenAI API, Groq">
+<img src="art/skills-languages.svg" width="270" alt="Languages: C++, Python, TypeScript, Rust, Kotlin, SQL">
+<img src="art/skills-lidar.svg" width="270" alt="LiDAR and ADAS: ROS, PCL, Eigen, OpenCV, CARLA, LeGO-LOAM">
+<img src="art/skills-devops.svg" width="270" alt="DevOps: Docker, Azure, Jenkins, GitHub Actions, Linux, Git">
+</p>
 
 ## Awards
 
