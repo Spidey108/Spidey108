@@ -25,11 +25,11 @@ You can try interactive demos of this work, made with invented data, on [my port
 ## Skills
 
 <p align="center">
-<img src="art/skills-full-stack.svg" width="412" alt="Full stack: Angular, React, Next.js, FastAPI, Django REST, Node.js, PostgreSQL, MongoDB">
+<img src="art/skills-full-stack.svg" width="412" alt="Full stack: Angular, React, Next.js, FastAPI, Django REST, Node.js, PostgreSQL, MongoDB, Redis, RabbitMQ">
 <img src="art/skills-applied-ai.svg" width="412" alt="Applied AI: RAG, LLM integration, embeddings, hybrid search, Qdrant, structured output">
-<img src="art/skills-languages.svg" width="270" alt="Languages: C++, Python, TypeScript, Rust, Kotlin, SQL">
-<img src="art/skills-lidar.svg" width="270" alt="LiDAR and ADAS: ROS, PCL, Eigen, OpenCV, CARLA, LeGO-LOAM">
-<img src="art/skills-devops.svg" width="270" alt="DevOps: Docker, Azure, Jenkins, GitHub Actions, Linux, Git">
+<img src="art/skills-languages.svg" width="270" alt="Languages: C++, C, Python, TypeScript, JavaScript, Rust, Kotlin, SQL, HTML and CSS">
+<img src="art/skills-lidar.svg" width="270" alt="LiDAR and ADAS: ROS, PCL, Eigen, OpenCV, CARLA, LeGO-LOAM, RViz, grid_map, CMake">
+<img src="art/skills-devops.svg" width="270" alt="DevOps and tests: Docker, Azure, Jenkins, GitHub Actions, Linux, Git, pytest, Playwright, GoogleTest">
 </p>
 
 ## Awards
