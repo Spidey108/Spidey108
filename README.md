@@ -1,6 +1,4 @@
-[![Aniket Wable, Software Developer](banner.png)](https://portfolio.134-98-144-57.nip.io)
-
-# Hi, I'm Aniket Wable
+<a href="https://portfolio.134-98-144-57.nip.io"><img src="art/banner.svg" width="100%" alt="Aniket Wable, software developer at KPIT Technologies: full-stack, C++, LiDAR perception and applied AI. KPIT hackathon winner, 2026."></a>
 
 I'm a software developer at KPIT Technologies in Pune, India. I work across **full-stack platforms, C++, LiDAR perception and applied AI**. Repair Flow won the KPIT hackathon in June 2026.
 
@@ -8,13 +6,13 @@ I'm a software developer at KPIT Technologies in Pune, India. I work across **fu
 
 ## Live projects
 
-My project code is private, but you can try the apps.
+My project code is private, but you can try the apps. Choose one to open it, or [download Arkive](https://github.com/Spidey108/Arkive-Release/releases/latest) for desktop and Android.
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Repair Flow](https://repairflow.134-98-144-57.nip.io)** | Turns vehicle service manuals into step-by-step repair guides, each step linked to its source page | Next.js, FastAPI, Qdrant, RAG |
-| **[Arkive](https://arkive.134-98-144-57.nip.io)** | Cloud storage in your own Telegram account, for web, desktop and Android ([downloads](https://github.com/Spidey108/Arkive-Release/releases/latest)) | Rust, React, Tauri, Kotlin |
-| **[Forge3D](https://forge3d.134-98-144-57.nip.io)** | A 3D printing marketplace, from instant pricing to delivery | FastAPI, PostgreSQL, React, Three.js |
+<p align="center">
+<a href="https://repairflow.134-98-144-57.nip.io"><img src="art/repair-flow.svg" width="270" alt="Repair Flow: turns vehicle service manuals into step-by-step repair guides with AI"></a>
+<a href="https://arkive.134-98-144-57.nip.io"><img src="art/arkive.svg" width="270" alt="Arkive: cloud storage in your own Telegram account, on web, desktop and Android"></a>
+<a href="https://forge3d.134-98-144-57.nip.io"><img src="art/forge3d.svg" width="270" alt="Forge3D: a 3D printing marketplace, from instant pricing to delivery"></a>
+</p>
 
 ## What I built at KPIT
 
@@ -26,11 +24,7 @@ You can try interactive demos of this work, made with invented data, on [my port
 
 ## Skills
 
-**Languages:** C++, Python, TypeScript, Rust, Kotlin, SQL\
-**Full stack:** Angular, React, Next.js, FastAPI, Django REST, Node.js, PostgreSQL, MongoDB\
-**Applied AI:** RAG, LLM integration, embeddings, hybrid search, Qdrant\
-**LiDAR and ADAS:** ROS, PCL, OpenCV, CARLA, LeGO-LOAM\
-**DevOps:** Docker, Azure, Jenkins, GitHub Actions
+<img src="art/skills.svg" width="100%" alt="Languages: C++, Python, TypeScript, Rust, Kotlin, SQL. Full stack: Angular, React, Next.js, FastAPI, Django REST, Node.js, PostgreSQL, MongoDB. Applied AI: RAG, LLM integration, embeddings, hybrid search, Qdrant. LiDAR and ADAS: ROS, PCL, OpenCV, CARLA, LeGO-LOAM. DevOps: Docker, Azure, Jenkins, GitHub Actions">
 
 ## Awards
 
